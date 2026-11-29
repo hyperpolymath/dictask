@@ -117,10 +117,6 @@ predecessors did.
 | yes
 | -
 
-| `archetypes/`
-| optional
-| template-only variation seam (ADR-0003); `just repo-init` removes it from minted repos
-
 | `benches/`
 | optional
 | Cargo-conventional at package root
@@ -137,6 +133,10 @@ predecessors did.
 | yes
 | repo-local session binding (template-mandated)
 
+| `dicta-task_chora.deed`
+| yes
+| the repo deed: universal AI entry point; family-7 allocation manifest + ply tree folded in (standards#837 pilot). Filename carries the repo slug (deed dispatch <stem>_chora.deed), so repo-init renames it at mint
+
 | `docs/`
 | yes
 | human documentation
@@ -152,10 +152,6 @@ predecessors did.
 | `mise.toml`
 | yes
 | pinned toolchains
-
-| `dicta-task_chora.deed`
-| yes
-| the repo deed: universal AI entry point; family-7 allocation manifest + ply tree folded in (standards#837 pilot). Filename carries the repo slug (deed dispatch <stem>_chora.deed), so repo-init renames it at mint
 
 | `scripts/`
 | yes
@@ -237,9 +233,7 @@ your own repo - but do not read their emptiness as neglect here.
 | `src/bridges/`
 | `src/contracts/`
 | `src/core/`
-| `src/definitions/`
 | `src/errors/`
-| `src/interface/generated/`
 | `src/interface/generated/abi/`
 | `tests/fuzz/`
 | `verification/benchmarks/`
