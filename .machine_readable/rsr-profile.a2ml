@@ -22,3 +22,10 @@ capabilities = [
   "container",          # build/container/
   "reproducible-build", # build/guix.scm
 ]
+
+# Released identity from hyperpolymath/standards canon.lock. The Dogfood Gate
+# compares all three pins; keep them in sync when adopting a canon release.
+[canon]
+version = "2.1.5"
+criteria_sha256 = "6a5aa8857bd0d0d58ef48827938ca17c251b6b854dacf59d306388d61694d82a"
+gates_sha256 = "5c510bba025be718deebb12d0333bfe7db2da43c66578b728b1a334df65290b1"
