@@ -8,6 +8,8 @@ workflows:
     '.github/workflows/codeql.yml':
         - 'actions/checkout@v7.0.1'
         - 'github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934'
+    '.github/workflows/copilot-setup-steps.yml':
+        - 'oven-sh/setup-bun@v2.2.0'
     '.github/workflows/deed-validate.yml':
         - 'actions/checkout@v7.0.1'
         - 'hyperpolymath/deed-ecosystem@main'
