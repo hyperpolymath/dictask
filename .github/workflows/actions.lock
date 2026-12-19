@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
     '.github/workflows/codeql.yml':
         - 'actions/checkout@v7.0.1'
-        - 'github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934'
+        - 'github/codeql-action@536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
     '.github/workflows/copilot-setup-steps.yml':
         - 'oven-sh/setup-bun@v2.2.0'
     '.github/workflows/deed-validate.yml':
@@ -57,8 +57,8 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/configure-pages@v6.0.0'
         - 'actions/deploy-pages@v5.0.1'
-        - 'actions/upload-pages-artifact@v5.0.0'
-        - 'haskell-actions/setup@v2.12.1'
+        - 'actions/upload-pages-artifact@v5.0.1'
+        - 'haskell-actions/setup@v2.13.0'
     '.github/workflows/push-email-notify.yml':
         - 'hyperpolymath/smtp-notify-action@v0.5.1'
     '.github/workflows/quality.yml':
@@ -68,7 +68,7 @@ workflows:
         - 'actions/attest-build-provenance@v4.2.2'
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
-        - 'softprops/action-gh-release@v3.0.5'
+        - 'softprops/action-gh-release@v3.0.6'
     '.github/workflows/rsr-compliance-canary.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/runtime-policy.yml':
@@ -83,7 +83,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
     '.github/workflows/sonarqube.yml':
         - 'actions/checkout@v7.0.1'
-        - 'sonarsource/sonarqube-scan-action@v8.5.1'
+        - 'sonarsource/sonarqube-scan-action@v9.0.0'
     '.github/workflows/static-analysis-gate.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/download-artifact@v8.0.2'
@@ -141,13 +141,8 @@ dependencies:
         owner_id: 44036562
         repo_id: 192626254
     'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a':
-        ref: '043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
+        ref: 'v7.0.1'
         commit: 'sha1-043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
-        owner_id: 44036562
-        repo_id: 192625955
-    'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f':
-        ref: 'v7.0.0'
-        commit: 'sha1-bbbca2ddaa5d8feaa63e36b76fdaad77386f024f'
         owner_id: 44036562
         repo_id: 192625955
     'actions/upload-artifact@v7.0.2':
@@ -155,13 +150,13 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'actions/upload-pages-artifact@v5.0.0':
-        ref: 'v5.0.0'
-        commit: 'sha1-fc324d3547104276b827a68afc52ff2a11cc49c9'
+    'actions/upload-pages-artifact@v5.0.1':
+        ref: 'v5.0.1'
+        commit: 'sha1-184611a949513b20f61dfa428290541c8711cfdf'
         owner_id: 44036562
         repo_id: 496012378
         uses:
-            - 'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f'
+            - 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
     'dependabot/fetch-metadata@v3.1.0':
         ref: 'v3.1.0'
         commit: 'sha1-25dd0e34f4fe68f24cc83900b1fe3fe149efef98'
@@ -192,9 +187,9 @@ dependencies:
         commit: 'sha1-54075bcc5e249e4758d363f27d099f55d843f124'
         owner_id: 47606891
         repo_id: 331103973
-    'github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934':
-        ref: 'v4.39.5'
-        commit: 'sha1-915412ff23e8b7659517e607487dbeae018f2934'
+    'github/codeql-action@536ab0cf61cdc964bbc218ac93b5274e7c297b2c':
+        ref: 'v4.39.7'
+        commit: 'sha1-536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
         owner_id: 9919
         repo_id: 259445878
     'github/codeql-action@cdf488f595d80d6e07e03d4674febd5ab45fa938':
@@ -207,9 +202,9 @@ dependencies:
         commit: 'sha1-abea47f85e598557f500fa1fd2ab7464fcb39406'
         owner_id: 1006268
         repo_id: 212984112
-    'haskell-actions/setup@v2.12.1':
-        ref: 'v2.12.1'
-        commit: 'sha1-0f8e8c99d88aeb3fbfd523f1ef2c6f762d10d64d'
+    'haskell-actions/setup@v2.13.0':
+        ref: 'v2.13.0'
+        commit: 'sha1-32491538473d282b03c60123adbd44def9677079'
         owner_id: 75048950
         repo_id: 623796603
     'hyperpolymath/cicd-suite@0da816c05ae7486671d863e07935f93981c0c2d5':
@@ -267,14 +262,14 @@ dependencies:
         commit: 'sha1-0c5077e51419868618aeaa5fe8019c62421857d6'
         owner_id: 108928776
         repo_id: 512644635
-    'softprops/action-gh-release@v3.0.5':
-        ref: 'v3.0.5'
-        commit: 'sha1-88b783939ccdbabad21b9a37510aed7fad5f2e60'
+    'softprops/action-gh-release@v3.0.6':
+        ref: 'v3.0.6'
+        commit: 'sha1-76df9a0d4636bcedaa4271df5a97749b18adabf5'
         owner_id: 2242
         repo_id: 204253808
-    'sonarsource/sonarqube-scan-action@v8.5.1':
-        ref: 'v8.5.1'
-        commit: 'sha1-70bad232163b09d998ea0707ee80c0ec80798c16'
+    'sonarsource/sonarqube-scan-action@v9.0.0':
+        ref: 'v9.0.0'
+        commit: 'sha1-df8fcbf68e4d0aa897a60b23717c13dec6bfe079'
         owner_id: 545988
         repo_id: 366408409
     'swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6':
