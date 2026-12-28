@@ -351,7 +351,7 @@ jobs:
         run: |
           set -euo pipefail
           LOCK="$RUNNER_TEMP/canon.lock"
-          URL="https://raw.githubusercontent.com/hyperpolymath/standards/main/canon.lock"
+          URL="https://raw.githubusercontent.com/metadatastician/standards/main/canon.lock"
           if ! curl -fsSL --retry 3 --max-time 30 "$URL" -o "$LOCK"; then
             echo "::error::could not fetch canon.lock from $URL"
             echo "The canon does not publish a released identity, so this repo"
@@ -596,7 +596,7 @@ jobs:
           fetch-depth: 0
       - uses: actions/checkout@v7.0.1
         with:
-          repository: hyperpolymath/standards
+          repository: metadatastician/standards
           path: _standards
       - uses: actions/checkout@v7.0.1
         with:
